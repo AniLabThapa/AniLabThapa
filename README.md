@@ -222,25 +222,9 @@ I am particularly interested in:
 
 ---
 
-## 07 / GITHUB ANALYTICS
 
-<div align="center">
 
-<a href="https://github.com/AniLabThapa">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AniLabThapa&show_icons=true&hide_border=true&bg_color=080D1A&title_color=36CFC9&icon_color=36CFC9&text_color=D9E2EC&rank_icon=github"/>
-</a>
-
-<a href="https://github.com/AniLabThapa">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AniLabThapa&layout=compact&hide_border=true&bg_color=080D1A&title_color=36CFC9&text_color=D9E2EC"/>
-</a>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=AniLabThapa&hide_border=true&background=080D1A&ring=36CFC9&fire=36CFC9&currStreakLabel=36CFC9&sideLabels=D9E2EC&dates=829AB1"/>
-
-</div>
-
----
-
-## 08 / BEYOND RESEARCH
+## 07 / BEYOND RESEARCH
 
 `Cinema` · `Philosophy` · `Financial Markets` · `Physics` · `Complex Systems`
 
