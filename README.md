@@ -1,16 +1,14 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:102A43,100:087E8B&height=240&section=header&text=ANIL%20THAPA&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=FINANCIAL%20DATA%20SCIENCE%20%7C%20STATISTICAL%20LEARNING%20%7C%20AI&descSize=15&descAlignY=58&descColor=C9F0F2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:102A43,100:087E8B&height=230&section=header&text=ANIL%20THAPA&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FINANCIAL%20DATA%20SCIENCE%20%7C%20STATISTICAL%20LEARNING%20%7C%20CAUSAL%20DISCOVERY&descSize=14&descAlignY=58&descColor=C9F0F2"/>
 
-### Researcher in Financial Econometrics & Machine Learning
+<h3>Statistically grounded machine learning for complex financial time series.</h3>
 
-Building statistically grounded learning methods for complex financial time series.
-
-<a href="mailto:anil369@gachon.ac.kr"><img src="https://img.shields.io/badge/EMAIL-Contact-102A43?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/thapa369/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-087E8B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://scholar.google.com/citations?hl=ko&user=YA02t2MAAAAJ"><img src="https://img.shields.io/badge/GOOGLE%20SCHOLAR-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
-
-<br/>
+<p>
+  <a href="mailto:anil369@gachon.ac.kr"><img src="https://img.shields.io/badge/EMAIL-anil369@gachon.ac.kr-102A43?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/thapa369/"><img src="https://img.shields.io/badge/LINKEDIN-thapa369-087E8B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://scholar.google.com/citations?hl=ko&user=YA02t2MAAAAJ"><img src="https://img.shields.io/badge/GOOGLE%20SCHOLAR-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
+</p>
 
 <img src="https://komarev.com/ghpvc/?username=AniLabThapa&style=flat-square&color=087E8B&label=PROFILE+VIEWS"/>
 
@@ -18,90 +16,74 @@ Building statistically grounded learning methods for complex financial time seri
 
 ---
 
-## 01 / ABOUT
+## `01` / About
 
-I am **Anil Thapa**, an AI researcher with a background in computer science and artificial intelligence, currently working in the **Financial Data Science Laboratory at Gachon University, South Korea**.
+I am **Anil Thapa**, an AI researcher in the **Financial Data Science Laboratory at Gachon University, South Korea**. My work sits at the intersection of **financial econometrics, statistical learning, and quantitative decision science**.
 
-My research focuses on the intersection of **financial econometrics, statistical learning, financial time-series analysis, and quantitative decision science**.
+Rather than treating financial prediction as a black-box problem, I build methods that embed **mathematical structure, nonlinear dependence, and temporal dynamics** directly into modern machine-learning models.
 
-I am interested in understanding how statistical structure, nonlinear dependence, and temporal dynamics can be incorporated into modern machine-learning methods.
-
-Rather than treating financial prediction as a purely black-box problem, I explore approaches that connect mathematical structure, statistical modeling, and computational learning.
-
-**Current research themes**
-
-- Financial econometrics and time-series modeling
-- Long-memory and nonlinear temporal dynamics
-- Multifractal analysis and cross-asset dependence
-- Statistical learning and deep learning for time series
-- Differentiable and structure-aware learning
-- Portfolio optimization and decision-focused learning
+> `ECONOMETRICS` ⟶ `TIME SERIES` ⟶ `DEPENDENCE & CAUSALITY` ⟶ `STATISTICAL LEARNING` ⟶ `DECISION SCIENCE`
 
 ---
 
-## 02 / RESEARCH INTERESTS
+## `02` / Research Areas
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**01. Financial Econometrics**
-
-- Financial time series
-- Volatility dynamics
+**01 · Financial Econometrics**
+- Time-series modeling
+- Volatility & nonstationarity
 - Long-memory processes
-- Nonstationarity
-- Structural changes
-- Financial forecasting
+- Structural breaks
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**02. Multiscale & Dependence Analysis**
-
-- Multifractal analysis
-- MFDFA / MFDCCA
+**02 · Multiscale Dependence**
+- Multifractal analysis (MFDFA/DCCA)
 - Cross-asset dependence
 - Long-range correlations
-- Nonlinear dynamics
 - Market interconnectedness
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**03. Statistical Learning & AI**
-
-- Statistical machine learning
+**03 · Statistical Learning & AI**
 - Deep learning for time series
 - Temporal convolutional networks
-- Automatic differentiation
-- Structure-aware learning
-- Decision-focused learning
-
-</td>
-<td width="50%" valign="top">
-
-**04. Causal Discovery & Inference**
-
-- Conditional causal discovery
-- Nonlinear causality in time series
-- Falsification-based causal discovery
+- Differentiable optimization
+- Structure-aware regularization
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**05. Quantitative Decision Science**
+**04 · Causal Discovery**
+- Conditional causal discovery
+- Nonlinear causality in time series
+- Pattern causality
+- Falsification-based inference
 
-- Portfolio optimization
+</td>
+<td width="33%" valign="top">
+
+**05 · Decision Science**
+- Decision-focused learning
 - Mean–variance optimization
 - Statistical arbitrage
-- Risk modeling
 - Optimization under uncertainty
-- Data-driven decisions
+
+</td>
+<td width="33%" valign="top">
+
+**06 · Evaluation & Risk**
+- Out-of-sample backtesting
+- Risk gating & control
+- Transaction-cost modeling
+- Uncertainty quantification
 
 </td>
 </tr>
@@ -109,122 +91,61 @@ Rather than treating financial prediction as a purely black-box problem, I explo
 
 ---
 
-## 03 / RESEARCH PROJECTS
+## `03` / Selected Research & Projects
 
-### 01 — Published Research
-
-**A Multifractal Cross-Correlation Framework for Cryptocurrency Pairs Trading with CAPM Filtering**
-
-[![Publication](https://img.shields.io/badge/PUBLICATION-Fractal%20and%20Fractional-087E8B?style=flat-square)](https://doi.org/10.3390/fractalfract10080530)
-[![DOI](https://img.shields.io/badge/DOI-10.3390%2Ffractalfract10080530-102A43?style=flat-square)](https://doi.org/10.3390/fractalfract10080530)
-
+### 📄 Published Paper
+**A Multifractal Cross-Correlation Framework for Cryptocurrency Pairs Trading with CAPM Filtering**  
 *Thapa, A., & Cho, P. (2026). Fractal and Fractional, 10(8), 530.*
 
-Developed a multifractal cross-correlation framework for cryptocurrency pairs trading, incorporating a single-index market-model filter to account for common market movements.
+[![Journal](https://img.shields.io/badge/Fractal%20and%20Fractional-2026-087E8B?style=flat-square)](https://doi.org/10.3390/fractalfract10080530)
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Ffractalfract10080530-102A43?style=flat-square)](https://doi.org/10.3390/fractalfract10080530)
 
-**Methods**
-
+Developed a multifractal cross-correlation framework for cryptocurrency pairs trading incorporating a single-index CAPM market-model filter to isolate common market movements.  
 `MFDCCA` `Multifractal Analysis` `CAPM Filtering` `Statistical Arbitrage` `Risk Evaluation`
 
-### 02 — Master's Thesis
+---
 
-**Temporal Learning of Multifractal Cross-Correlation Features for Cryptocurrency Pairs Trading with CAPM Filtering**
+### 🎓 Master's Thesis
+**Temporal Learning of Multifractal Cross-Correlation Features for Cryptocurrency Pairs Trading with CAPM Filtering**  
+[![Repo](https://img.shields.io/badge/GitHub-AniLabThapa%2FTCN-102A43?style=flat-square&logo=github)](https://github.com/AniLabThapa/TCN)
 
-Investigates how temporal learning can exploit the evolution of multifractal dependence features to support quantitative trading decisions.
-
-**Methods**
-
+Investigates temporal convolutional networks (TCNs) as a complementary learning and risk-gating mechanism over sequential multifractal dependence features, evaluated rigorously against statistical baselines.  
 `CAPM` `MFDCCA` `TCN` `Temporal Learning` `Risk Gating` `Out-of-Sample Evaluation`
 
-The research explores temporal convolutional networks as a complementary learning and risk-filtering mechanism rather than assuming that deep learning necessarily outperforms the statistical baseline.
+---
 
-**Repository:** [AniLabThapa/TCN](https://github.com/AniLabThapa/TCN)
+### 🔬 Ongoing Independent Research
+**Differentiable Multifractal-DFA: A Structure-Preserving Regularizer for Decision-Focused Portfolio Learning**  
+[![Repo](https://img.shields.io/badge/GitHub-AniLabThapa%2FDFL-102A43?style=flat-square&logo=github)](https://github.com/AniLabThapa/DFL)
 
-### 03 — Ongoing Independent Research
-
-**Differentiable Multifractal-DFA: A Structure-Preserving Regularizer for Decision-Focused Portfolio Learning**
-
-Explores the integration of differentiable multifractal analysis into machine-learning objectives for portfolio optimization.
-
-**Research components**
-
-- Differentiable multifractal analysis
-- PyTorch and automatic differentiation
-- Structure-preserving regularization
-- Decision-focused learning
-- Mean–variance optimization
-- Neural network-based learning
-
-**Repository:** [AniLabThapa/DFL](https://github.com/AniLabThapa/DFL)
+Integrates differentiable multifractal detrended fluctuation analysis directly into PyTorch-based mean–variance portfolio optimization objectives via automatic differentiation.  
+`Differentiable MF-DFA` `PyTorch` `CVXPYLayers` `Decision-Focused Learning` `Mean–Variance Optimization`
 
 ---
 
-## 04 / TECHNICAL TOOLKIT
-
-**Machine Learning & Deep Learning**
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,python,sklearn&theme=dark"/>
-</p>
-
-**Scientific & Financial Computing**
-
-<p>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,scipy,r&theme=dark"/>
-</p>
-
-**Development & Research Environment**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,cpp,jupyter,latex,vscode&theme=dark"/>
-</p>
-
----
-
-## 05 / EDUCATION
-
-**M.S. in Artificial Intelligence**  
-Gachon University · South Korea · 2025–2026
-
-- Financial Data Science Laboratory
-- Research in financial econometrics and machine learning
-- GPA: 4.34 / 4.50
-
-**B.S. in Computer Science / Information Technology**  
-Godawari College · Tribhuvan University · Nepal · 2018–2022
-
-**Selected Coursework**
-
-`Advanced Financial Time Series Analysis` · `Optimization Theory for ML` · `Reinforcement Learning` · `Data-Centric AI` · `Advanced AI`
-
----
-
-## 06 / FUTURE RESEARCH
-
-My long-term research interests are centered on developing statistically grounded computational methods for complex temporal data.
-
-I am particularly interested in:
-
-- Statistical learning for dependent and nonstationary time series.
-- Machine learning methods grounded in financial econometrics.
-- Nonlinear dependence and multiscale temporal modeling.
-- Conditional and nonlinear causal discovery in multivariate time series.
-- Falsification-based approaches for evaluating causal hypotheses.
-- Forecasting, uncertainty quantification, and decision-focused optimization.
-
-**Research trajectory**
+## `04` / Technical Toolkit
 
 <div align="center">
 
-`ECONOMETRICS` → `TIME SERIES` → `DEPENDENCE & CAUSAL DISCOVERY` → `STATISTICAL LEARNING` → `AI`
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,r,cpp,matlab,git,github,linux,latex,vscode&theme=dark"/>
+
+<br/><br/>
+
+![Keras](https://img.shields.io/badge/Keras-102A43?style=flat-square&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-102A43?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-102A43?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-087E8B?style=flat-square&logo=scipy&logoColor=white)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-087E8B?style=flat-square)
+![CVXPY](https://img.shields.io/badge/CVXPY-102A43?style=flat-square)
+![CVXPYLayers](https://img.shields.io/badge/CVXPYLayers-087E8B?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-102A43?style=flat-square&logo=nvidia&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-087E8B?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
 ---
 
-
-
-## 07 / BEYOND RESEARCH
+## `05` / Beyond Research
 
 `Cinema` · `Philosophy` · `Financial Markets` · `Physics` · `Complex Systems`
 
@@ -232,10 +153,9 @@ I am particularly interested in:
 
 <br/>
 
-### STATISTICS × MACHINE LEARNING × FINANCE
-
+**STATISTICS × MACHINE LEARNING × FINANCE**  
 *Understanding structure. Learning from data. Making better decisions.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:102A43,100:087E8B&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:102A43,100:087E8B&height=105&section=footer"/>
 
 </div>
