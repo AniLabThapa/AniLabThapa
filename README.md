@@ -95,6 +95,12 @@ Rather than treating financial prediction as a purely black-box problem, I explo
 - Optimization under uncertainty
 - Data-driven decisions
 
+**04. Causal Discovery & Inference**
+
+- Conditional causal discovery
+- Nonlinear causality in time series
+- Falsification-based causal discovery
+
 </td>
 </tr>
 </table>
